@@ -2,7 +2,7 @@
 
 ### 🤖 AI & Machine Learning Enthusiast | Python Developer
 
-I'm a **BSc IT student** passionate about Artificial Intelligence, Machine Learning, and Python development.
+I'm a **MCA student** passionate about Artificial Intelligence, Machine Learning, and Python development.
 
 I enjoy building practical projects, solving problems, and continuously learning new technologies. 🚀
 
@@ -10,7 +10,7 @@ I enjoy building practical projects, solving problems, and continuously learning
 
 ## 🚀 About Me
 
-* 🎓 BSc IT Student
+* 🎓 MCA Student
 * 🤖 AI & Machine Learning Enthusiast
 * 🐍 Python Developer
 * 🧠 Exploring Natural Language Processing
